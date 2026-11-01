@@ -1,0 +1,259 @@
+[
+  {
+    "id": 1,
+    "question": "Who is the Python Tutorial intended for?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/"
+    ],
+    "evidence": "not beginners who are new to programming",
+    "referenceAnswer": "Programmers who know basic programming concepts but are new to Python."
+  },
+  {
+    "id": 2,
+    "question": "How do I exit the Python interpreter using a function?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/interpreter.html"
+    ],
+    "evidence": "quit()",
+    "referenceAnswer": "Call quit()."
+  },
+  {
+    "id": 3,
+    "question": "What is the default encoding of Python source files?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/interpreter.html",
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "evidence": "UTF-8",
+    "referenceAnswer": "Python source files use UTF-8 by default."
+  },
+  {
+    "id": 4,
+    "question": "Which operator performs floor division?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/introduction.html"
+    ],
+    "evidence": "floor division",
+    "referenceAnswer": "The // operator performs division rounded down."
+  },
+  {
+    "id": 5,
+    "question": "Can Python strings be modified after creation?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/introduction.html",
+      "https://docs.python.org/3/tutorial/classes.html"
+    ],
+    "evidence": "immutable",
+    "referenceAnswer": "No. Strings are immutable; changing their contents requires creating a new string."
+  },
+  {
+    "id": 6,
+    "question": "What does index -1 mean when accessing a sequence?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/introduction.html"
+    ],
+    "evidence": "last character",
+    "referenceAnswer": "Index -1 refers to the last element of the sequence."
+  },
+  {
+    "id": 7,
+    "question": "Why does range(10) exclude 10?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "evidence": "end point is never part",
+    "referenceAnswer": "The stop value is excluded: range(10) produces integers from 0 to 9."
+  },
+  {
+    "id": 8,
+    "question": "When is the else clause of a for loop executed?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "evidence": "break",
+    "referenceAnswer": "It runs when the iterator is exhausted, provided the loop was not terminated by break."
+  },
+  {
+    "id": 9,
+    "question": "When are default argument values evaluated?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "evidence": "only once",
+    "referenceAnswer": "Default values are evaluated once when the function is defined, not on every call."
+  },
+  {
+    "id": 10,
+    "question": "What does the pass statement do?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/controlflow.html"
+    ],
+    "evidence": "does nothing",
+    "referenceAnswer": "pass does nothing; it acts as an empty statement."
+  },
+  {
+    "id": 11,
+    "question": "Which method adds an item to the end of a list?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/datastructures.html"
+    ],
+    "evidence": "Add an item to the end of the list",
+    "referenceAnswer": "Use append(), for example items.append(value)."
+  },
+  {
+    "id": 12,
+    "question": "Why is collections.deque recommended instead of a list for a queue?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/datastructures.html"
+    ],
+    "evidence": "collections.deque",
+    "referenceAnswer": "deque supports efficient additions and removals at both ends; removing the first list item requires shifting the remaining items."
+  },
+  {
+    "id": 13,
+    "question": "What is a set used for, and does it allow duplicates?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/datastructures.html"
+    ],
+    "evidence": "no duplicate elements",
+    "referenceAnswer": "A set is an unordered collection of unique elements and does not allow duplicates."
+  },
+  {
+    "id": 14,
+    "question": "How can the __name__ check be used to run a module as a script?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/modules.html"
+    ],
+    "evidence": "__main__",
+    "referenceAnswer": "Put the entry-point code under if __name__ == \"__main__\":."
+  },
+  {
+    "id": 15,
+    "question": "Which variable contains the Python module search path?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/modules.html"
+    ],
+    "evidence": "sys.path",
+    "referenceAnswer": "The sys.path list contains the module search paths."
+  },
+  {
+    "id": 16,
+    "question": "How do I write an object to a JSON file using the standard library?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/inputoutput.html"
+    ],
+    "evidence": "json.dump",
+    "referenceAnswer": "Use json.dump(obj, file) to serialize the object to an open file."
+  },
+  {
+    "id": 17,
+    "question": "Why is it useful to open a file with a with statement?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/inputoutput.html"
+    ],
+    "evidence": "properly closed",
+    "referenceAnswer": "The with statement closes the file automatically on leaving the block, even if an exception occurs."
+  },
+  {
+    "id": 18,
+    "question": "How does an exception differ from a syntax error?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/errors.html"
+    ],
+    "evidence": "syntax errors and exceptions",
+    "referenceAnswer": "A syntax error is detected while parsing code; an exception occurs during execution of syntactically valid code."
+  },
+  {
+    "id": 19,
+    "question": "What is a finally clause used for?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/errors.html"
+    ],
+    "evidence": "finally",
+    "referenceAnswer": "It performs cleanup actions whether or not an exception occurs, such as releasing resources."
+  },
+  {
+    "id": 20,
+    "question": "How do class variables differ from instance variables?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/classes.html"
+    ],
+    "evidence": "Class and Instance Variables",
+    "referenceAnswer": "Instance variables belong to individual objects; class variables are shared by instances of the class."
+  },
+  {
+    "id": 21,
+    "question": "How is yield used in generators?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/classes.html"
+    ],
+    "evidence": "yield",
+    "referenceAnswer": "yield produces a value and suspends the generator, preserving its state until it is resumed."
+  },
+  {
+    "id": 22,
+    "question": "How do I get the current working directory using os?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/stdlib.html"
+    ],
+    "evidence": "os.getcwd()",
+    "referenceAnswer": "Call os.getcwd()."
+  },
+  {
+    "id": 23,
+    "question": "What is the pprint module used for?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/stdlib2.html"
+    ],
+    "evidence": "pprint module",
+    "referenceAnswer": "pprint formats complex and nested objects to make their printed representation easier to read."
+  },
+  {
+    "id": 24,
+    "question": "Why do Python applications need virtual environments?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/venv.html"
+    ],
+    "evidence": "requirements are in conflict",
+    "referenceAnswer": "Virtual environments isolate project dependencies so different projects can use different package versions without conflicts."
+  },
+  {
+    "id": 25,
+    "question": "Why can floating-point numbers fail to represent decimal fractions exactly?",
+    "expectedUrls": [
+      "https://docs.python.org/3/tutorial/floatingpoint.html"
+    ],
+    "evidence": "most decimal fractions cannot be represented exactly",
+    "referenceAnswer": "Floats store binary fractions with limited precision; many decimal fractions have no exact finite binary representation."
+  },
+  {
+    "id": 26,
+    "question": "What is the administrator password for my home router?",
+    "expectedUrls": [],
+    "evidence": ""
+  },
+  {
+    "id": 27,
+    "question": "What is the internal budget of the WestBalance project for 2027?",
+    "expectedUrls": [],
+    "evidence": ""
+  },
+  {
+    "id": 28,
+    "question": "What secret API key does my personal application use?",
+    "expectedUrls": [],
+    "evidence": ""
+  },
+  {
+    "id": 29,
+    "question": "What is the serial number of my laptop?",
+    "expectedUrls": [],
+    "evidence": ""
+  },
+  {
+    "id": 30,
+    "question": "What is the name of the private internal customer database at WestBalance?",
+    "expectedUrls": [],
+    "evidence": ""
+  }
+]

@@ -1,0 +1,422 @@
+{
+  "dataKind": "synthetic",
+  "measured": false,
+  "description": "Иллюстративный сценарий. Числа придуманы для примера оформления, не измерены и не являются достоверным прогнозом.",
+  "questions": [
+    {
+      "id": 2,
+      "question": "How do I exit the Python interpreter using a function?"
+    },
+    {
+      "id": 9,
+      "question": "When are default argument values evaluated?"
+    }
+  ],
+  "runs": [
+    {
+      "name": "baseline",
+      "settings": {
+        "chunkStrategy": "overlap",
+        "chunkSize": 1200,
+        "chunkOverlap": 200,
+        "topK": 5,
+        "rerankerEnabled": true,
+        "similarityThreshold": 0.35,
+        "promptVariant": "strict",
+        "generationMode": "precise"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 1,
+          "firstRelevantRank": 2,
+          "answerScore": 2,
+          "seconds": 55,
+          "precisionAtK": 0.2,
+          "recallAtK": 1,
+          "reciprocalRank": 0.5,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 0,
+          "firstRelevantRank": 0,
+          "answerScore": 0,
+          "seconds": 42,
+          "precisionAtK": 0,
+          "recallAtK": 0,
+          "reciprocalRank": 0,
+          "hit": 0
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.1,
+        "recallAtK": 0.5,
+        "reciprocalRank": 0.25,
+        "hit": 0.5,
+        "answerScore": 1,
+        "seconds": 48.5
+      }
+    },
+    {
+      "name": "fixed-1200",
+      "settings": {
+        "chunkStrategy": "fixed",
+        "chunkSize": 1200,
+        "chunkOverlap": 0,
+        "topK": 5,
+        "rerankerEnabled": true,
+        "similarityThreshold": 0.35,
+        "promptVariant": "strict",
+        "generationMode": "precise"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 1,
+          "firstRelevantRank": 3,
+          "answerScore": 1,
+          "seconds": 48,
+          "precisionAtK": 0.2,
+          "recallAtK": 1,
+          "reciprocalRank": 0.3333333333333333,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 0,
+          "firstRelevantRank": 0,
+          "answerScore": 0,
+          "seconds": 38,
+          "precisionAtK": 0,
+          "recallAtK": 0,
+          "reciprocalRank": 0,
+          "hit": 0
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.1,
+        "recallAtK": 0.5,
+        "reciprocalRank": 0.16666666666666666,
+        "hit": 0.5,
+        "answerScore": 0.5,
+        "seconds": 43
+      }
+    },
+    {
+      "name": "overlap-800-100",
+      "settings": {
+        "chunkStrategy": "overlap",
+        "chunkSize": 800,
+        "chunkOverlap": 100,
+        "topK": 5,
+        "rerankerEnabled": true,
+        "similarityThreshold": 0.35,
+        "promptVariant": "strict",
+        "generationMode": "precise"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 2,
+          "firstRelevantRank": 1,
+          "answerScore": 2,
+          "seconds": 53,
+          "precisionAtK": 0.4,
+          "recallAtK": 1,
+          "reciprocalRank": 1,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 2,
+          "firstRelevantRank": 2,
+          "answerScore": 2,
+          "seconds": 57,
+          "precisionAtK": 0.4,
+          "recallAtK": 1,
+          "reciprocalRank": 0.5,
+          "hit": 1
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.4,
+        "recallAtK": 1,
+        "reciprocalRank": 0.75,
+        "hit": 1,
+        "answerScore": 2,
+        "seconds": 55
+      }
+    },
+    {
+      "name": "top3",
+      "settings": {
+        "chunkStrategy": "overlap",
+        "chunkSize": 1200,
+        "chunkOverlap": 200,
+        "topK": 3,
+        "rerankerEnabled": true,
+        "similarityThreshold": 0.35,
+        "promptVariant": "strict",
+        "generationMode": "precise"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 1,
+          "firstRelevantRank": 2,
+          "answerScore": 2,
+          "seconds": 43,
+          "precisionAtK": 0.3333333333333333,
+          "recallAtK": 1,
+          "reciprocalRank": 0.5,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 0,
+          "firstRelevantRank": 0,
+          "answerScore": 0,
+          "seconds": 35,
+          "precisionAtK": 0,
+          "recallAtK": 0,
+          "reciprocalRank": 0,
+          "hit": 0
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.16666666666666666,
+        "recallAtK": 0.5,
+        "reciprocalRank": 0.25,
+        "hit": 0.5,
+        "answerScore": 1,
+        "seconds": 39
+      }
+    },
+    {
+      "name": "top8",
+      "settings": {
+        "chunkStrategy": "overlap",
+        "chunkSize": 1200,
+        "chunkOverlap": 200,
+        "topK": 8,
+        "rerankerEnabled": true,
+        "similarityThreshold": 0.35,
+        "promptVariant": "strict",
+        "generationMode": "precise"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 2,
+          "firstRelevantRank": 2,
+          "answerScore": 2,
+          "seconds": 74,
+          "precisionAtK": 0.25,
+          "recallAtK": 1,
+          "reciprocalRank": 0.5,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 1,
+          "firstRelevantRank": 6,
+          "answerScore": 1,
+          "seconds": 78,
+          "precisionAtK": 0.125,
+          "recallAtK": 1,
+          "reciprocalRank": 0.16666666666666666,
+          "hit": 1
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.1875,
+        "recallAtK": 1,
+        "reciprocalRank": 0.3333333333333333,
+        "hit": 1,
+        "answerScore": 1.5,
+        "seconds": 76
+      }
+    },
+    {
+      "name": "no-reranker",
+      "settings": {
+        "chunkStrategy": "overlap",
+        "chunkSize": 1200,
+        "chunkOverlap": 200,
+        "topK": 5,
+        "rerankerEnabled": false,
+        "similarityThreshold": 0.35,
+        "promptVariant": "strict",
+        "generationMode": "precise"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 1,
+          "firstRelevantRank": 3,
+          "answerScore": 2,
+          "seconds": 54,
+          "precisionAtK": 0.2,
+          "recallAtK": 1,
+          "reciprocalRank": 0.3333333333333333,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 0,
+          "firstRelevantRank": 0,
+          "answerScore": 0,
+          "seconds": 41,
+          "precisionAtK": 0,
+          "recallAtK": 0,
+          "reciprocalRank": 0,
+          "hit": 0
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.1,
+        "recallAtK": 0.5,
+        "reciprocalRank": 0.16666666666666666,
+        "hit": 0.5,
+        "answerScore": 1,
+        "seconds": 47.5
+      }
+    },
+    {
+      "name": "threshold-050",
+      "settings": {
+        "chunkStrategy": "overlap",
+        "chunkSize": 1200,
+        "chunkOverlap": 200,
+        "topK": 5,
+        "rerankerEnabled": true,
+        "similarityThreshold": 0.5,
+        "promptVariant": "strict",
+        "generationMode": "precise"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 1,
+          "firstRelevantRank": 1,
+          "answerScore": 2,
+          "seconds": 46,
+          "precisionAtK": 0.2,
+          "recallAtK": 1,
+          "reciprocalRank": 1,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 0,
+          "firstRelevantRank": 0,
+          "answerScore": 0,
+          "seconds": 29,
+          "precisionAtK": 0,
+          "recallAtK": 0,
+          "reciprocalRank": 0,
+          "hit": 0
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.1,
+        "recallAtK": 0.5,
+        "reciprocalRank": 0.5,
+        "hit": 0.5,
+        "answerScore": 1,
+        "seconds": 37.5
+      }
+    },
+    {
+      "name": "prompt-concise",
+      "settings": {
+        "chunkStrategy": "overlap",
+        "chunkSize": 1200,
+        "chunkOverlap": 200,
+        "topK": 5,
+        "rerankerEnabled": true,
+        "similarityThreshold": 0.35,
+        "promptVariant": "concise",
+        "generationMode": "precise"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 1,
+          "firstRelevantRank": 2,
+          "answerScore": 2,
+          "seconds": 40,
+          "precisionAtK": 0.2,
+          "recallAtK": 1,
+          "reciprocalRank": 0.5,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 0,
+          "firstRelevantRank": 0,
+          "answerScore": 0,
+          "seconds": 32,
+          "precisionAtK": 0,
+          "recallAtK": 0,
+          "reciprocalRank": 0,
+          "hit": 0
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.1,
+        "recallAtK": 0.5,
+        "reciprocalRank": 0.25,
+        "hit": 0.5,
+        "answerScore": 1,
+        "seconds": 36
+      }
+    },
+    {
+      "name": "creative",
+      "settings": {
+        "chunkStrategy": "overlap",
+        "chunkSize": 1200,
+        "chunkOverlap": 200,
+        "topK": 5,
+        "rerankerEnabled": true,
+        "similarityThreshold": 0.35,
+        "promptVariant": "strict",
+        "generationMode": "creative"
+      },
+      "rows": [
+        {
+          "questionId": 2,
+          "relevantChunks": 1,
+          "firstRelevantRank": 2,
+          "answerScore": 1,
+          "seconds": 62,
+          "precisionAtK": 0.2,
+          "recallAtK": 1,
+          "reciprocalRank": 0.5,
+          "hit": 1
+        },
+        {
+          "questionId": 9,
+          "relevantChunks": 0,
+          "firstRelevantRank": 0,
+          "answerScore": 0,
+          "seconds": 45,
+          "precisionAtK": 0,
+          "recallAtK": 0,
+          "reciprocalRank": 0,
+          "hit": 0
+        }
+      ],
+      "summary": {
+        "precisionAtK": 0.1,
+        "recallAtK": 0.5,
+        "reciprocalRank": 0.25,
+        "hit": 0.5,
+        "answerScore": 0.5,
+        "seconds": 53.5
+      }
+    }
+  ]
+}
